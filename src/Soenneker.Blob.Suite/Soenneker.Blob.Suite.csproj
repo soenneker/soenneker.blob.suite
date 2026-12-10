@@ -42,9 +42,9 @@
         <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
         <None Include="..\..\icon.png" Pack="true" PackagePath="\" />
         <PackageReference Include="Soenneker.Blob.Copy" Version="11.0.1156" />
-        <PackageReference Include="Soenneker.Blob.Delete" Version="11.0.3230" />
-        <PackageReference Include="Soenneker.Blob.Download" Version="11.0.3782" />
-        <PackageReference Include="Soenneker.Blob.Service" Version="11.0.2705" />
-        <PackageReference Include="Soenneker.Blob.Upload" Version="11.0.3404" />
+        <PackageReference Include="Soenneker.Blob.Delete" Version="11.0.3232" />
+        <PackageReference Include="Soenneker.Blob.Download" Version="11.0.3783" />
+        <PackageReference Include="Soenneker.Blob.Service" Version="11.0.2706" />
+        <PackageReference Include="Soenneker.Blob.Upload" Version="11.0.3405" />
     </ItemGroup>
 </Project>
