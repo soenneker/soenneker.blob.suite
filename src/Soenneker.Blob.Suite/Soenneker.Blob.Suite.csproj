@@ -41,7 +41,7 @@
         <None Include="..\..\README.md" Pack="true" PackagePath="\" />
         <None Include="..\..\LICENSE" Pack="true" PackagePath="\" />
         <None Include="..\..\icon.png" Pack="true" PackagePath="\" />
-        <PackageReference Include="Soenneker.Blob.Copy" Version="11.0.1160" />
+        <PackageReference Include="Soenneker.Blob.Copy" Version="11.0.1162" />
         <PackageReference Include="Soenneker.Blob.Delete" Version="11.0.3242" />
         <PackageReference Include="Soenneker.Blob.Download" Version="11.0.3796" />
         <PackageReference Include="Soenneker.Blob.Service" Version="11.0.2714" />
