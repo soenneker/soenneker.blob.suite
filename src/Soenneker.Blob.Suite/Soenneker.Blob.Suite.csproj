@@ -45,6 +45,6 @@
         <PackageReference Include="Soenneker.Blob.Delete" Version="11.0.3276" />
         <PackageReference Include="Soenneker.Blob.Download" Version="11.0.3839" />
         <PackageReference Include="Soenneker.Blob.Service" Version="11.0.2741" />
-        <PackageReference Include="Soenneker.Blob.Upload" Version="11.0.3445" />
+        <PackageReference Include="Soenneker.Blob.Upload" Version="11.0.3446" />
     </ItemGroup>
 </Project>
